@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" fill="white">
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-weight="900" font-style="italic" font-size="42" letter-spacing="-1">
+    <text x="60" y="42" text-anchor="middle">ifood</text>
+  </g>
+  <path d="M 30 55 Q 60 68 88 55" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 82 49 L 90 55 L 84 62" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
