@@ -10,7 +10,7 @@ export const site = {
     estado: "PA",
   },
   horario: {
-    semana: { dias: "Seg a Sáb", abre: "08:00", fecha: "20:00" },
+    semana: { dias: "Seg a Sáb", abre: "09:00", fecha: "20:00" },
     domingo: { dias: "Dom e feriados", abre: "10:00", fecha: "19:00" },
   },
   contato: {
