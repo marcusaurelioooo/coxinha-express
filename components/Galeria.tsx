@@ -12,7 +12,7 @@ type FotoGaleria = {
 const fotos: FotoGaleria[] = [
   {
     src: "/produtos/IMG_2020.jpg",
-    alt: "Cones de salgados com refrigerantes Fanta, Coca e Tuchaua",
+    alt: "Cones de mini salgados com refrigerantes Fanta, Coca e Tuchaua",
     pos: "center 30%",
   },
   {
@@ -22,7 +22,7 @@ const fotos: FotoGaleria[] = [
   },
   {
     src: "/produtos/IMG_2022.jpg",
-    alt: "Cone aberto de salgados com refrigerante Garoto",
+    alt: "Cone aberto de mini salgados com refrigerante Garoto",
     pos: "center 70%",
   },
   {
@@ -52,7 +52,7 @@ const fotos: FotoGaleria[] = [
   },
   {
     src: "/produtos/IMG_1992.jpg",
-    alt: "Cone close-up de salgados Coxinha Express",
+    alt: "Cone close-up de mini salgados Coxinha Express",
     pos: "center 75%",
   },
 ];

@@ -34,13 +34,13 @@ export const cardapio: Categoria[] = [
       {
         nome: "Cone simples 15 und (1 sabor)",
         descricao:
-          "Cone de salgados com 15 unidades do sabor que você escolher. Pra matar a vontade rapidinho.",
+          "Cone de mini salgados com 15 unidades do sabor que você escolher. Pra matar a vontade rapidinho.",
         serve: "1 pessoa",
       },
       {
         nome: "Cone mix 15 und (até 3 sabores)",
         descricao:
-          "Cone de salgados com 15 unidades e variedade de até 3 sabores. Pra quem não consegue escolher só um.",
+          "Cone de mini salgados com 15 unidades e variedade de até 3 sabores. Pra quem não consegue escolher só um.",
         serve: "1 pessoa",
       },
     ],
@@ -60,12 +60,12 @@ export const cardapio: Categoria[] = [
       },
       {
         nome: "Cone simples 15 und (1 sabor) + refri lata",
-        descricao: "Cone de salgados de 1 sabor + refri lata.",
+        descricao: "Cone de mini salgados de 1 sabor + refri lata.",
         serve: "1 pessoa",
       },
       {
         nome: "Cone mix 15 und (até 3 sabores) + refri lata",
-        descricao: "Cone de salgados com até 3 sabores + refri lata.",
+        descricao: "Cone de mini salgados com até 3 sabores + refri lata.",
         serve: "1 pessoa",
       },
     ],
@@ -73,7 +73,7 @@ export const cardapio: Categoria[] = [
   {
     id: "kits-festa",
     nome: "Kits Festa",
-    descricao: "120 unidades de salgado + Tuchaua 2L. Pra reunir a galera.",
+    descricao: "120 unidades de mini salgado + Tuchaua 2L. Pra reunir a galera.",
     emoji: "🎉",
     imagem: "/produtos/IMG_2011.jpg",
     imagemPos: "center 35%",
@@ -82,13 +82,13 @@ export const cardapio: Categoria[] = [
       {
         nome: "Kit festa - simples (1 sabor) + Tuchaua 2L",
         descricao:
-          "120 unidades de salgados do sabor que você escolher + Tuchaua 2L. Serve até 4 pessoas.",
+          "120 unidades de mini salgados do sabor que você escolher + Tuchaua 2L. Serve até 4 pessoas.",
         serve: "4 pessoas",
       },
       {
         nome: "Kit festa - mix (até 6 sabores) + Tuchaua 2L",
         descricao:
-          "120 unidades de salgados com variedade de até 6 sabores + Tuchaua 2L. Pra agradar todo mundo.",
+          "120 unidades de mini salgados com variedade de até 6 sabores + Tuchaua 2L. Pra agradar todo mundo.",
         serve: "4 pessoas",
       },
     ],
@@ -103,13 +103,13 @@ export const cardapio: Categoria[] = [
     itens: [
       {
         nome: "Kit festa - simples (1 sabor) + Coca-Cola 2L",
-        descricao: "120 unidades de salgados (1 sabor) + Coca-Cola 2L.",
+        descricao: "120 unidades de mini salgados (1 sabor) + Coca-Cola 2L.",
         serve: "4 pessoas",
       },
       {
         nome: "Kit festa - mix (até 6 sabores) + Coca-Cola 2L",
         descricao:
-          "120 unidades de salgados com até 6 sabores + Coca-Cola 2L.",
+          "120 unidades de mini salgados com até 6 sabores + Coca-Cola 2L.",
         serve: "4 pessoas",
       },
     ],

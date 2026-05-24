@@ -59,7 +59,7 @@ export function Sobre() {
           <div className="group relative aspect-[3/4] overflow-hidden rounded-3xl shadow-xl ring-4 ring-brand-yellow/30">
             <Image
               src="/produtos/IMG_2022.jpg"
-              alt="Cone aberto de salgados Coxinha Express com refrigerante"
+              alt="Cone aberto de mini salgados Coxinha Express com refrigerante"
               fill
               loading="lazy"
               quality={70}
@@ -74,11 +74,11 @@ export function Sobre() {
               Sobre a gente
             </span>
             <h2 className="mt-2 font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-              Salgado bom faz festa virar lembrança.
+              Mini salgado bom faz festa virar lembrança.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-foreground/80">
               Na <strong className="text-brand-red">Coxinha Express</strong>,
-              preparamos salgados e churros para você curtir do seu jeito: uma
+              preparamos mini salgados e churros para você curtir do seu jeito: uma
               porção para matar a vontade ou um kit gigante para reunir a
               família e os amigos. Tudo crocante, fresquinho e entregue
               rapidinho na sua casa em Belém.

@@ -27,8 +27,8 @@ const perguntas: Pergunta[] = [
     a: "Pelo iFood aceitamos todas as formas que a plataforma oferece (cartão, Pix, dinheiro na entrega). Pelo WhatsApp combinamos no momento — Pix, cartão na entrega ou dinheiro.",
   },
   {
-    q: "Vocês vendem salgados congelados pra revenda?",
-    a: "Sim, temos salgados congelados saindo direto da nossa fábrica, com preço de atacado. Veja a seção 'Revenda' acima e fale com a gente no WhatsApp pra saber mais.",
+    q: "Vocês vendem mini salgados congelados pra revenda?",
+    a: "Sim, temos mini salgados congelados saindo direto da nossa fábrica, com preço de atacado. Veja a seção 'Revenda' acima e fale com a gente no WhatsApp pra saber mais.",
     destaque: true,
     badge: "Para revendedores",
   },

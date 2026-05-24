@@ -7,15 +7,11 @@ const vantagens = [
   },
   {
     titulo: "Aumente seu faturamento",
-    texto: "Margem boa para o seu negócio, salgado que vende sozinho.",
+    texto: "Margem boa para o seu negócio, mini salgado que vende sozinho.",
   },
   {
     titulo: "Variedade de sabores",
-    texto: "Coxinha, kibe, bolinha, esfiha e mais. Tudo congelado.",
-  },
-  {
-    titulo: "Logística para Belém e região",
-    texto: "Entrega organizada para o seu ponto de revenda.",
+    texto: "Kibe, misto, risole de carne, risole de calabresa, coxinha de frango e surpresa de queijo. Tudo congelado.",
   },
 ];
 
@@ -43,17 +39,17 @@ export function Revenda() {
           <h2 className="mt-6 font-display text-2xl font-extrabold leading-[1.15] sm:text-3xl md:text-4xl">
             Aumente seu faturamento
             <span className="mt-2 block text-brand-yellow">
-              revendendo nossos salgados
+              revendendo nossos mini salgados
             </span>
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             Lanchonete, mercadinho, cantina, evento — leve o sabor da Coxinha
-            Express para o seu negócio. Salgados congelados direto da fábrica,
+            Express para o seu negócio. Mini salgados congelados direto da fábrica,
             com preço de atacado.
           </p>
         </div>
 
-        <div className="mx-auto mt-12 grid max-w-3xl gap-5 sm:grid-cols-2">
+        <div className="mx-auto mt-12 grid max-w-4xl gap-5 sm:grid-cols-2 md:grid-cols-3">
           {vantagens.map((v) => (
             <div
               key={v.titulo}
@@ -73,7 +69,7 @@ export function Revenda() {
         <div className="mt-12 text-center">
           <a
             href={whatsappLink(
-              "Olá! Tenho interesse em revender os salgados da Coxinha Express. Pode me passar mais detalhes sobre como funciona?"
+              "Olá! Tenho interesse em revender os mini salgados da Coxinha Express. Pode me passar mais detalhes sobre como funciona?"
             )}
             target="_blank"
             rel="noopener noreferrer"

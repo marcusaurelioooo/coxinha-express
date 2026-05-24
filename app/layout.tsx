@@ -18,12 +18,12 @@ const display = Archivo_Black({
 });
 
 export const metadata: Metadata = {
-  title: "Coxinha Express — Salgados e Churros em Belém",
+  title: "Coxinha Express — Mini Salgados e Churros em Belém",
   description:
-    "Coxinhas, salgados e churros pra você ou pra sua festa! Delivery em Belém (Marco). Peça pelo iFood ou WhatsApp.",
+    "Mini salgados e churros pra você ou pra sua festa! Delivery em Belém (Marco). Peça pelo iFood ou WhatsApp.",
   keywords: [
     "coxinha",
-    "salgados",
+    "mini salgados",
     "churros",
     "delivery",
     "Belém",
@@ -32,9 +32,9 @@ export const metadata: Metadata = {
     "kit festa",
   ],
   openGraph: {
-    title: "Coxinha Express — Salgados e Churros em Belém",
+    title: "Coxinha Express — Mini Salgados e Churros em Belém",
     description:
-      "Coxinhas, salgados e churros pra você ou pra sua festa! Delivery em Belém.",
+      "Mini salgados e churros pra você ou pra sua festa! Delivery em Belém.",
     type: "website",
     locale: "pt_BR",
   },

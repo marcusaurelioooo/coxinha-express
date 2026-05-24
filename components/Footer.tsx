@@ -61,7 +61,7 @@ export function Footer() {
               </span>
             </div>
             <p className="mt-4 text-sm text-white/70">
-              Salgados e churros direto da fábrica para sua casa. Belém — PA.
+              Mini salgados e churros direto da fábrica para sua casa. Belém — PA.
             </p>
           </div>
 

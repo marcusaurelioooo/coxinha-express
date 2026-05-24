@@ -1,8 +1,8 @@
 export const site = {
   nome: "Coxinha Express",
-  slogan: "Salgados e churros pra você ou pra sua festa!",
+  slogan: "Mini salgados e churros pra você ou pra sua festa!",
   descricao:
-    "Estoque e entrega de salgados e churros em Belém. Coxinhas crocantes por fora, recheadas com sabor por dentro.",
+    "Estoque e entrega de mini salgados e churros em Belém. Coxinhas crocantes por fora, recheadas com sabor por dentro.",
   endereco: {
     rua: "Av. Rômulo Maiorana, H. 3",
     bairro: "Marco",

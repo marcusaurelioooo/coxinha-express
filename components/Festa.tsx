@@ -29,7 +29,7 @@ export function Festa() {
           <div className="group relative aspect-[3/4] overflow-hidden rounded-3xl shadow-2xl ring-4 ring-brand-red/20">
             <Image
               src="/produtos/IMG_2006.jpg"
-              alt="Kit Festa Coxinha Express - 120 salgados + refrigerante"
+              alt="Kit Festa Coxinha Express - 120 mini salgados + refrigerante"
               fill
               loading="lazy"
               quality={70}
@@ -47,7 +47,7 @@ export function Festa() {
               Pra sua festa
             </span>
             <h2 className="mt-4 font-display text-3xl font-extrabold text-brand-red-dark sm:text-4xl md:text-5xl">
-              Vai ter festa? A gente leva o salgado.
+              Vai ter festa? A gente leva o mini salgado.
             </h2>
             <p className="mt-4 text-lg text-foreground/80">
               Kit Festa com 120 salgadinhos + refri 2L. Escolha 1 sabor ou

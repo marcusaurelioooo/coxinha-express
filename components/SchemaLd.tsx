@@ -10,7 +10,7 @@ export function SchemaLd() {
     url: "https://coxinhaexpress.com.br",
     telephone: `+55${site.contato.whatsapp}`,
     priceRange: "$",
-    servesCuisine: ["Brazilian", "Salgados", "Churros"],
+    servesCuisine: ["Brazilian", "Mini Salgados", "Churros"],
     address: {
       "@type": "PostalAddress",
       streetAddress: site.endereco.rua,

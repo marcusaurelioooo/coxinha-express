@@ -78,7 +78,7 @@ export function Hero() {
           <div className="group relative h-[400px] w-[300px] overflow-hidden rounded-3xl shadow-2xl ring-4 ring-brand-yellow/40 sm:h-[460px] sm:w-[345px] md:h-[520px] md:w-[390px]">
             <Image
               src="/produtos/IMG_2020.jpg"
-              alt="Cones de salgados Coxinha Express com refrigerantes"
+              alt="Cones de mini salgados Coxinha Express com refrigerantes"
               fill
               priority
               quality={75}

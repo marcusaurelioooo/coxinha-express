@@ -1,6 +1,6 @@
 # Coxinha Express — Site
 
-Site institucional / vitrine da **Coxinha Express** (salgados e churros — Belém/PA).
+Site institucional / vitrine da **Coxinha Express** (mini salgados e churros — Belém/PA).
 Vitrine pura: não vende pelo site, todos os CTAs apontam pra WhatsApp ou iFood.
 
 ## Stack
